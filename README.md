@@ -46,6 +46,7 @@ If these notes help you, consider a small tip:
 
 ### 工具（工具 / 效率）
 - [attrib +h 会穿透 junction](工具/attrib-hides-junction-target.md)
+- [运动交给 3D，质感交给模型](工具/blender-previs-motion.md)
 - [路径迁移的三种写法](工具/path-migration-three-variants.md)
 - [跑 pandas / organize 等第三方 CLI 前，先清掉 Hermes venv 的泄漏](工具/pythonpath-leak.md)
 
